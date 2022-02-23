@@ -1,6 +1,6 @@
 Finished assignment 1.
 
-# Issues encountered
+# Issues, Questions, and Thoughts
 
 A group of samples has a mean that significantly deviates from the rest of the samples. After discussing with the professor, I understood that it is likely because of a rather dramatic change in expression level between the control and experiment groups.
 
