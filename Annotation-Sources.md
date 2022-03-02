@@ -4,7 +4,9 @@ DisProt (Database of Intrinsically Disordered Proteins) contains manually curate
 
 ### 2. When and where was it published? Was it published? 
 
-The latest version was published in January 2022, on Nucleic Acid Research.
+The latest version was published in January 2022, on Nucleic Acid Research [1].
+
+https://academic.oup.com/nar/article/50/D1/D480/6439667
 
 ### 3. Is this annotation set updated regularly or is it a static source? The annotation set updates regularly. 
 
@@ -21,3 +23,15 @@ The data is accessible in JSON, TSV, and FASTA format via download at https://di
 ### 6. What identifiers are associated with these annotations? 
 
 Apart from the DisProt and IDPO (Intrinsic Disordered Protein Ontology) used for this database, each annotation is also associated with its UniProt IDs, GO identifiers, and the ECO identifier associated with the experimental methods used to determine the disorder regions.
+
+## References
+
+[1] Nucleic Acids Research, Volume 50, Issue D1, 7 January 2022, Pages D480–D487, https://doi.org/10.1093/nar/gkab1082
+
+[2] DisProt: Intrinsic protein disorder annotation in 2020
+Hatos et al., (2020) Nucleic Acids Research, 48 (D1), pp. D269-D276. 
+https://doi.org/10.1093/nar/gkz975 
+
+[3] DisProt 7.0: A major update of the database of disordered proteins
+Piovesan et al., (2017) Nucleic Acids Research, 45 (D1), pp. D219-D227.
+https://doi.org/10.1093/nar/gkw1056 
