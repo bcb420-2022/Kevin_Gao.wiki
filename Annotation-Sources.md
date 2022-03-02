@@ -8,6 +8,10 @@ The latest version was published in January 2022, on Nucleic Acid Research [1].
 
 https://academic.oup.com/nar/article/50/D1/D480/6439667
 
+The initial publication was in 2017, also on Nucleic Acid Research [3].
+
+https://academic.oup.com/nar/article/45/D1/D219/2574181
+
 ### 3. Is this annotation set updated regularly or is it a static source? The annotation set updates regularly. 
 
 There have been 8 releases since 2016.
