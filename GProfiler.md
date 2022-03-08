@@ -2,25 +2,25 @@
 
 | Data Source               | Top Term              | Term ID |
 | -----------               | -----------           |----------- 
-| GO biological process     | Immune response       | GO:0006955 |
+| GO biological process     | Immune response       | GO:0002376 |
 | Reactome                  | Immune system         | REAC:R-HSA-168256 |
-| WikiPathways              | Allograft Rejection   | WP:WP2328 |
+| WikiPathways              | TYROBP causal network in microglia   | WP:WP3945 |
 
 ## 2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
 
-| Data Source               | Top Term              | Genes in the geneset |
-| -----------               | -----------           |----------- 
-| GO biological process     | Immune response       | 251 |
-| Reactome                  | Immune system         | 218 |
-| WikiPathways              | Allograft Rejection   | 31 |
+| Data Source               | Top Term               | Genes in the geneset |
+| -----------               | -----------            |----------- 
+| GO biological process     | Immune system response | 287 |
+| Reactome                  | Immune system          | 218 |
+| WikiPathways              | TYROBP causal network in microglia    | 27 |
 
 ## 3. How many genes from our query are found in the above genesets?
 
-| Data Source               | Top Term              | Query genes found |
-| -----------               | -----------           |----------- 
-| GO biological process     | Immune response       | 424 |
-| Reactome                  | Immune system         | 331 |
-| WikiPathways              | Allograft Rejection   | 286 |
+| Data Source               | Top Term               | Query genes found |
+| -----------               | -----------            |----------- 
+| GO biological process     | Immune system response | 424 |
+| Reactome                  | Immune system          | 331 |
+| WikiPathways              | TYROBP causal network in microglia    | 286 |
 
 ## 4.Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
 
