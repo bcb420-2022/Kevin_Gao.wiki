@@ -5,7 +5,7 @@ List of journal entries
 - [Account Setup](Account-Setup)
 - [Assignment 1](Assignment-1)
 - [Annotation Sources](Annotation-Sources)
-- [GProfiler](G:Profiler)
+- [GProfiler](GProfiler)
 
 # insights!
 
