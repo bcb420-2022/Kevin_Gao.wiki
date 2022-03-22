@@ -7,6 +7,7 @@ List of journal entries
 - [Annotation Sources](Annotation-Sources)
 - [G:Profiler](GProfiler)
 - [Assignment 2](Assignment-2)
+- [GSEA](GSEA)
 
 # insights!
 
