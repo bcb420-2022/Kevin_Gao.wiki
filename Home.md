@@ -2,8 +2,13 @@ Welcome to Kevin Gao's course wiki for BCB420 2022!
 
 # Journal
 
+## Homework Journal Entries
 - [Account Setup](Account-Setup)
-- [Assignment 1](Assignment-1)
 - [Annotation Sources](Annotation-Sources)
+
+## Assignment Journal Entries
+
+- [Assignment 1](Assignment-1)
+- [Assignment 2](Assignment-2)
 
 # insights!
