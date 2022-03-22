@@ -5,6 +5,8 @@ Welcome to Kevin Gao's course wiki for BCB420 2022!
 ## Homework Journal Entries
 - [Account Setup](Account-Setup)
 - [Annotation Sources](Annotation-Sources)
+- [G:Profiler](GProfiler)
+- [GSEA](GSEA)
 
 ## Assignment Journal Entries
 
