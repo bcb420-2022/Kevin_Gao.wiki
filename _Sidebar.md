@@ -6,6 +6,7 @@ List of journal entries
 - [Assignment 1](Assignment-1)
 - [Annotation Sources](Annotation-Sources)
 - [G:Profiler](GProfiler)
+- [Assignment 2](Assignment-2)
 
 # insights!
 
