@@ -1,1 +1,1 @@
-.
+Here is a roadmap and summary of the course. It is hard to put it in text format, so I just attached the pictures here.
