@@ -1,6 +1,6 @@
 Here is a roadmap and summary of the course. It is hard to put it in text format, so I just attached the pictures here
 
-## First half - Data Acquisition and Thresholded Analysis
+## First half - Data Preprocessing and Thresholded Analysis
 ![System Bio-1](https://user-images.githubusercontent.com/8512235/162547640-71080dfe-ddff-421e-a391-ea487d70bc58.jpg)
 
 ## Non-thresholded analysis and GSEA
