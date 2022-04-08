@@ -12,3 +12,5 @@ List of journal entries
 # insights!
 
 List of insights! entries
+
+- [Overview and insights!](Overview-and-insights!)
