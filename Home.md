@@ -14,3 +14,5 @@ Welcome to Kevin Gao's course wiki for BCB420 2022!
 - [Assignment 2](Assignment-2)
 
 # insights!
+
+- [Overview and insights!](Overview-and-insights!)
