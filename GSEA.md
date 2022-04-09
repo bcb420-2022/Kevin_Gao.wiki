@@ -8,7 +8,7 @@ I ran GSEA directed from Java GUI it has provided. When the interface prompted t
 
 ## 1. Explain the reasons for using each of the above parameters
 
-**Choice of geneset**: I chose to use the Bader's Lab geneset since it was introduced in class. It was curated to remove all electronically inferred genes, so we will get only results that have been experimentally verified. It was updated frequently with previous versions archived. In this analysis, I used the compilation from March 1st, 2020 as specified in the instruction. This ensures a reproducible result.
+**Choice of geneset**: I chose to use the Bader's Lab geneset since it was introduced in class. It was curated to remove all electronically inferred genes, so we will get only results that have been experimentally verified. It was updated frequently with previous versions archived. In this analysis, I used the compilation from March 1st, 2021 as specified in the instruction. This ensures a reproducible result.
 
 **Max geneset size**: We should choose a smaller number to exclude the broad, generic, and non-descriptive terms.
 
