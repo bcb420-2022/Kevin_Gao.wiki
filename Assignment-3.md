@@ -46,11 +46,12 @@ We will focus on pathways related to ER stress response and pathways involving I
 
 ## Network Analysis
 
-What is a good way to present a large and complicated network? In my report, I presented the overall network structure with zoomed-in view of details of the part of the network that I will be focusing on in the upcoming sections.
+What is a good way to present a large and complicated network? In my report, I presented the overall network structure with a zoomed-in view of details of the part of the network that I will be focusing on in the upcoming sections.
 
 For pathway analysis, I tried using the built-in analysis tool provided by Reactome. How does that differ from the analyses that we have done in this course?
 
-For the second method for pathway analysis, I overlayed the logFC and p-value on the pathway diagram. In the beginning, I was unsure how I can do this other than entering the values manually in Cytoscpae. I also tried using AutoAnnotate to annotate the p-values, but it seems that AutoAnnotate does not support annotating using values from an imported table (attributes that are not an intrinsic property of the network). Eventually, I managed to automate this using CyREST through RCy3.
+
+For the second method for pathway analysis, I imported the pathway from Reactome and imported the normalized expression data created in previous assignments (first exported to CSV format) into Cytoscape. I overlayed the logFC and p-value on the pathway diagram. In the beginning, I was unsure how I can do this other than entering the values manually in Cytoscpae. I also tried using AutoAnnotate to annotate the p-values, but it seems that AutoAnnotate does not support annotating using values from an imported table (attributes that are not an intrinsic property of the network). Eventually, I managed to automate this using CyREST through RCy3.
 
 ```r
 nodes <- RCy3::getAllNodes()
@@ -66,3 +67,5 @@ for (n in nodes) {
 ```
 
 The RESTful API manual over Swagger was quite helpful.
+
+To get the coloring working (coloring nodes by logFC), I just went to Style, chose a color palette, and selected continuous mapping from logFC to the color gradient.
